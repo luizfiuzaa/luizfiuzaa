@@ -1,5 +1,5 @@
 # 🎓 Graduation:
-- **Faculdade Líbano,** _MBA on Artificial Intelligence,_ **2026 - at the moment**,
+- **FACULDADE LÍBANO,** _MBA on Artificial Intelligence,_ **2026 - at the moment**,
 - **FATEC TATUÍ,** _Technologist in Systems Analysis and Development,_ **2024 - 2025**,
 - **ETEC SALES GOMES,** _Systems Development Technician,_ **2021 - 2023**.
  
